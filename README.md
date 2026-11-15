@@ -1,13 +1,3 @@
-
-<div align="center">
-
-<picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=shadow-monarch-33&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293586478%3Fu%3D836a097c4b440b315fc6c8fdca534b9a16ad6bb4%26v%3D4&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=shadow-monarch-33&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293586478%3Fu%3D836a097c4b440b315fc6c8fdca534b9a16ad6bb4%26v%3D4&mode=dark" width="100%" alt="Shadow Monarch — profile" />
-  </picture>
-
----
-  
 <p align="center">
 <img
  src="https://raw.githubusercontent.com/Shadow-Monarch-33/github-solar-system/main/output/solar-system.svg"
@@ -121,24 +111,6 @@ your algorithms, from your first sub-30 to as fast as you possibly can!
 </td>
 </tr>
 </table>
-
----
-
-<h2>Activity</h2>
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://www.gitskins.com/api/section/heatmap?username=shadow-monarch-33&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293586478%3Fu%3D836a097c4b440b315fc6c8fdca534b9a16ad6bb4%26v%3D4&mode=light&v=2"
-    />
-    <img
-      src="https://www.gitskins.com/api/section/heatmap?username=shadow-monarch-33&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F293586478%3Fu%3D836a097c4b440b315fc6c8fdca534b9a16ad6bb4%26v%3D4&mode=dark&v=2"
-      width="100%"
-      alt="GitHub contribution heatmap"
-    />
-  </picture>
-</p>
 
 ---
 
