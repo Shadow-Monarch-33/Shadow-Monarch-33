@@ -1,6 +1,6 @@
 <p align="center">
 <img
- src="https://raw.githubusercontent.com/Shadow-Monarch-33/github-solar-system/main/output/solar-system.svg"
+ src="https://raw.githubusercontent.com/Shadow-Monarch-33/github-solar-system/main/output/solar-system-all.svg"
  alt="My GitHub Solar System"
  width="100%"
 />
