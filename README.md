@@ -16,17 +16,6 @@
 
 ---
 
-<p>
-<strong>Building cool ideas and sometimes weird but useful tools!</strong>
-</p>
-<p>
-<em>You never know what you might just need.</em>
-</p>
-
-</div>
-
----
-
 <table>
 <tr>
 <td width="50%" valign="top">
