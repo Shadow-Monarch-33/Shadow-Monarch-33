@@ -10,7 +10,7 @@
 <p align="center">
   <sub>
      🪐 Built with Python & SVG 🪐
-    <a href="https://github.com/Shadow-Monarch-33/github-solar-system"><strong>Explore the source ↗</strong></a>
+    <a href="https://github.com/Shadow-Monarch-33/github-solar-system"><strong>Explore the source ↗</strong></a> · <a href="https://shadowmonarch33.vercel.app/"><strong>View my portfolio ↗</strong></a>
   </sub>
 </p>
 
